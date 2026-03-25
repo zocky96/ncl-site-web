@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nclautoservices.com/sitemap.xml
+Sitemap: https://ncl-site-web.vercel.app/sitemap.xml
